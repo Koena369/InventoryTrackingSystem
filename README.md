@@ -20,3 +20,8 @@ Run `Main.java` to test CRUD:
 - List items
 - Update items
 - Delete items
+##  Database Setup
+SQL script is provided in `/sql/items_table.sql`:
+- Creates `items` table
+- Creates `items_seq` sequence
+- Creates `items_trigger` for auto‑increment IDs
