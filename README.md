@@ -2,7 +2,7 @@
 
 ##  Overview
 Java + Oracle XE project demonstrating CRUD operations with JDBC.  
-Built in NetBeans IDE, structured into packages for CV and exam readiness.
+Built in NetBeans IDE, structured into packages.
 
 ## Requirements
 - Oracle XE 11g
